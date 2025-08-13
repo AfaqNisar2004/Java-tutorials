@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/10. Quiz Game/10. Quiz Game.iml" filepath="$PROJECT_DIR$/10. Quiz Game/10. Quiz Game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/11.Snake water Game/11.Snake water Game.iml" filepath="$PROJECT_DIR$/11.Snake water Game/11.Snake water Game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2.Compound Interest Calculator/2.Compound Interest Calculator.iml" filepath="$PROJECT_DIR$/2.Compound Interest Calculator/2.Compound Interest Calculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3.Weight conversion system/3.Weight conversion system.iml" filepath="$PROJECT_DIR$/3.Weight conversion system/3.Weight conversion system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4.Resturant menu/4.Resturant menu.iml" filepath="$PROJECT_DIR$/4.Resturant menu/4.Resturant menu.iml" />
+      <module fileurl="file://$PROJECT_DIR$/5.Guessing game/5.Guessing game.iml" filepath="$PROJECT_DIR$/5.Guessing game/5.Guessing game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/6.Borrow management System/6.Borrow management System.iml" filepath="$PROJECT_DIR$/6.Borrow management System/6.Borrow management System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/7.Contact Book/7.Contact Book.iml" filepath="$PROJECT_DIR$/7.Contact Book/7.Contact Book.iml" />
+      <module fileurl="file://$PROJECT_DIR$/8.ATM system/8.ATM system.iml" filepath="$PROJECT_DIR$/8.ATM system/8.ATM system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/9.Dice roller Ascii art game/9.Dice roller Ascii art game.iml" filepath="$PROJECT_DIR$/9.Dice roller Ascii art game/9.Dice roller Ascii art game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Mad Libs Game/Mad Libs Game.iml" filepath="$PROJECT_DIR$/Mad Libs Game/Mad Libs Game.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Projects.iml" filepath="$PROJECT_DIR$/.idea/Projects.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/10.For loop/10.For loop.iml" filepath="$PROJECT_DIR$/10.For loop/10.For loop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/11.Methods/11.Methods.iml" filepath="$PROJECT_DIR$/11.Methods/11.Methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/12.Arrays/12.Arrays.iml" filepath="$PROJECT_DIR$/12.Arrays/12.Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/14.OOP/14.OOP.iml" filepath="$PROJECT_DIR$/14.OOP/14.OOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2d Arrays/2d Arrays.iml" filepath="$PROJECT_DIR$/2d Arrays/2d Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/6.Ternery operator/6.Ternery operator.iml" filepath="$PROJECT_DIR$/6.Ternery operator/6.Ternery operator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/7.Enhanced Switch/7.Enhanced Switch.iml" filepath="$PROJECT_DIR$/7.Enhanced Switch/7.Enhanced Switch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/9.While loop/9.While loop.iml" filepath="$PROJECT_DIR$/9.While loop/9.While loop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Logical operators/Logical operators.iml" filepath="$PROJECT_DIR$/Logical operators/Logical operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Math  class/Math  class.iml" filepath="$PROJECT_DIR$/Math  class/Math  class.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Problems.iml" filepath="$PROJECT_DIR$/Problems.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Random/Random.iml" filepath="$PROJECT_DIR$/Random/Random.iml" />
+    </modules>
+  </component>
+</project>
